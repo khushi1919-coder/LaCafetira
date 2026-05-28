@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#CFFFFFFF"
+    android:padding="10dp"
+    tools:context=".CategoryDetailActivity">
+
+    <!-- Page Title (Category Name) -->
+    <TextView
+        android:id="@+id/categoryNameText"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:background="@drawable/edittext_background"
+        android:fontFamily="@font/alkalami"
+        android:gravity="center"
+        android:text="Category"
+        android:textColor="@color/font"
+        android:textSize="30sp"
+        android:textStyle="bold" />
+
+    <!-- Back Button -->
+    <ImageView
+        android:id="@+id/backButton"
+        android:layout_width="30dp"
+        android:layout_height="30dp"
+        android:src="@drawable/ic_back"
+        android:layout_marginTop="12dp"
+        android:layout_marginLeft="8dp"
+        android:layout_gravity="start"/>
+
+    <!-- Horizontal Scroll View for Categories -->
+    <HorizontalScrollView
+        android:id="@+id/categoryContainer1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/categoryNameText"
+        android:layout_marginTop="10dp"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:id="@+id/categoryContainer"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:padding="5dp">
+        </LinearLayout>
+    </HorizontalScrollView>
+
+    <!-- RecyclerView for Subcategories -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerViewSubcategories"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/categoryContainer1"
+        android:layout_marginTop="10dp"
+        android:scrollbars="vertical"/>
+</RelativeLayout>

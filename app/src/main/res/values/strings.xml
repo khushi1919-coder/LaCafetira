@@ -1,0 +1,47 @@
+<resources>
+    <string name="app_name">lacafeteriaa</string>
+    <string name="navigation_drawer_open">Open Navigation Drawer</string>
+    <string name="navigation_drawer_close">Close Navigation Drawer</string>
+
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="menu">Menu</string>
+    <string name="default_web_client_id">\n</string>
+
+    // contact page
+    <string name="instagram_handle">\u0040la_cafeteria_surat</string>
+    <string name="facebook_handle">\La Cafeteria</string>
+
+
+    <item name="spinnerToppings" type="id" />
+
+    <string name="cafe_name">☕ LaCafeteria Cafe</string>
+    <string name="reserve_seat_subtitle">Reserve Your Perfect Seat</string>
+    <string name="booking_details">Booking Details</string>
+    <string name="date">Date</string>
+    <string name="time">Time</string>
+    <string name="number_of_guests">Number of Guests</string>
+    <string name="default_date">Dec 23, 2024</string>
+    <string name="default_time">14:30</string>
+    <string name="no_table_selected">No table selected</string>
+    <string name="selected_table">Selected Table</string>
+    <string name="choose_seating">Choose Your Seating</string>
+    <string name="tap_available_tables">Tap on available tables to select</string>
+
+
+    <!-- Content Descriptions -->
+    <string name="cafe_logo">Cafe Logo</string>
+
+    <string name="table_icon">Table</string>
+    <string name="capacity_icon">Capacity</string>
+
+
+    <string name="available">Available</string>
+    <string name="selected">Selected</string>
+    <string name="booked">Booked</string>
+
+    <string name="book_selected_table">Book Table</string>
+    <string name="table_booked">Table %d booked successfully!</string>
+    <string name="table_selected">Selected Table: %d</string>
+
+
+</resources>

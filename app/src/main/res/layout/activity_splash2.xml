@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".splash2">
+
+   <ImageView
+       android:layout_width="match_parent"
+       android:layout_height="match_parent"
+       android:scaleType="centerCrop"
+       android:src="@drawable/image1" />
+
+   <TextView
+       android:id="@+id/greetingText"
+       android:layout_width="match_parent"
+       android:layout_height="wrap_content"
+       android:layout_marginStart="1dp"
+       android:layout_marginTop="210dp"
+       android:layout_marginEnd="-1dp"
+       android:fontFamily="@font/alkalami"
+       android:gravity="center"
+       android:shadowColor="#805620"
+       android:shadowDx="10"
+       android:shadowDy="2"
+       android:shadowRadius="4"
+       android:textAlignment="center"
+       android:textColor="#FFFFFF"
+       android:textSize="32sp"
+       android:textStyle="bold" />
+
+   <TextView
+       android:id="@+id/textView"
+       android:layout_width="wrap_content"
+       android:layout_height="wrap_content"
+       android:layout_marginLeft="30dp"
+       android:layout_marginRight="30dp"
+       android:fontFamily="@font/alkalami"
+       android:gravity="center"
+       android:layout_below="@+id/greetingText"
+       android:shadowColor="#805620"
+       android:shadowDy="5"
+       android:shadowDx="5"
+       android:text="Welcome to La Cafeteria. tune in , explore the world of coffee , and enjoy your favorites. "
+       android:textAlignment="center"
+       android:textColor="@color/white"
+       android:textSize="18sp" />
+
+
+</RelativeLayout>

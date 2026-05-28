@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="AppTheme" parent="Theme.AppCompat.Light.DarkActionBar">
+    </style>
+
+    <style name="ToolbarTheme" parent="ThemeOverlay.AppCompat.navTheme">
+        <item name="colorPrimary">@color/white</item>
+        <item name="android:fontFamily">@font/alkalami</item>
+    </style>
+
+    <style name="CustomAlertDialog" parent="Theme.MaterialComponents.Light.Dialog.Alert">
+        <item name="android:background">@color/dialogBackground</item>
+        <item name="android:fontFamily">@font/alkalami</item>
+    </style>
+
+   <style name="RoundImageView" parent="">
+
+       <item name="cornerFamily">rounded</item>
+       <item name="cornerSize">20dp</item>
+       <item name="color">@color/black</item>
+   </style>
+
+    <style name="RoundImageView1">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">20dp</item>
+    </style>
+
+    <style name="RectangleRoundedImage" parent="Widget.MaterialComponents.ShapeableImageView">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">8dp</item>
+    </style>
+
+    <style name="DatePickerDialogTheme" parent="Theme.MaterialComponents.Light.Dialog">
+        <!-- Dialog background -->
+        <item name="android:windowBackground">@android:color/white</item>
+
+        <!-- Date numbers & month title -->
+        <item name="android:textColorPrimary">@android:color/black</item>
+        <item name="android:textColorSecondary">@android:color/black</item>
+
+        <!-- Selected date circle color -->
+        <item name="colorAccent">@color/font</item> <!-- you can change this -->
+
+        <!-- Buttons -->
+        <item name="android:buttonBarPositiveButtonStyle">@style/DatePickerButton</item>
+        <item name="android:buttonBarNegativeButtonStyle">@style/DatePickerButton</item>
+    </style>
+
+    <style name="DatePickerButton" parent="Widget.MaterialComponents.Button.TextButton.Dialog">
+        <item name="android:textColor">@android:color/black</item>
+    </style>
+
+    <style name="TimePickerDialogTheme" parent="Theme.MaterialComponents.Light.Dialog">
+        <!-- Dialog background -->
+        <item name="android:windowBackground">@android:color/white</item>
+
+        <!-- Date numbers & month title -->
+        <item name="android:textColorPrimary">@android:color/black</item>
+        <item name="android:textColorSecondary">@android:color/black</item>
+
+        <!-- Selected date circle color -->
+        <item name="colorAccent">@color/font</item> <!-- you can change this -->
+
+        <!-- Buttons -->
+        <item name="android:buttonBarPositiveButtonStyle">@style/TimePickerButton</item>
+        <item name="android:buttonBarNegativeButtonStyle">@style/TimePickerButton</item>
+    </style>
+
+    <style name="TimePickerButton" parent="Widget.MaterialComponents.Button.TextButton.Dialog">
+        <item name="android:textColor">@android:color/black</item>
+    </style>
+    <style name="CustomSearchView" parent="ThemeOverlay.AppCompat.Dark.ActionBar">
+        <item name="colorControlNormal">@android:color/black</item>
+        <item name="android:textColor">@android:color/black</item>
+        <item name="android:textColorHint">@color/background</item>
+    </style>
+
+
+</resources>

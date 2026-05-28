@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Available -->
+    <item android:state_enabled="true" android:state_selected="false">
+        <shape android:shape="oval">
+            <solid android:color="@color/table_available_border" />
+        </shape>
+    </item>
+
+    <!-- Selected -->
+    <item android:state_selected="true">
+        <shape android:shape="oval">
+            <solid android:color="@color/table_selected_border" />
+        </shape>
+    </item>
+
+    <!-- Booked -->
+    <item android:state_enabled="false">
+        <shape android:shape="oval">
+            <solid android:color="@color/table_booked_border" />
+        </shape>
+    </item>
+</selector>

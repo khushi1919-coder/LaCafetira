@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="oval" >
+
+    <!-- we define background color -->
+   <solid android:color="@color/colorPrimary" />
+
+    <!-- <gradient
+        android:angle="0"
+        android:startColor="#EC0654"
+        android:endColor="#D56A8E"
+        android:centerColor="#E15C89"/> -->
+    <!-- we define border color and thick -->
+    <stroke
+        android:width="2dp"
+        android:color="@color/white" />
+
+    <!-- we define corner radius, note that radius can be different for each corner -->
+
+</shape>

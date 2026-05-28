@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".HomeFragment">
+
+    <!-- Toolbar -->
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="@color/background"
+        android:elevation="4dp"
+        android:theme="@style/ThemeOverlay.AppCompat.Dark.ActionBar"
+        app:popupTheme="@style/ThemeOverlay.AppCompat.Light" />
+
+    <!-- Search Bar Layout -->
+    <RelativeLayout
+        android:id="@+id/searchLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/toolbar"
+        android:layout_marginTop="3dp"
+        android:padding="5dp"
+        android:visibility="gone">
+
+        <androidx.appcompat.widget.SearchView
+            android:id="@+id/searchView"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            app:defaultQueryHint="Search Categories..."
+            android:background="@drawable/rounded_searchview_background" />
+    </RelativeLayout>
+
+    <!-- ViewFlipper -->
+    <ViewFlipper
+        android:id="@+id/viewFlipper"
+        android:layout_width="match_parent"
+        android:layout_height="220dp"
+        android:layout_below="@id/searchLayout"
+        android:layout_margin="5dp">
+
+        <com.google.android.material.imageview.ShapeableImageView
+            android:id="@+id/videoView1"
+            android:layout_width="match_parent"
+            android:layout_height="220dp"
+            android:adjustViewBounds="true"
+            android:scaleType="centerCrop"
+            android:src="@drawable/s111"
+            app:shapeAppearanceOverlay="@style/RoundImageView" />
+
+        <com.google.android.material.imageview.ShapeableImageView
+            android:id="@+id/videoView2"
+            android:layout_width="match_parent"
+            android:layout_height="220dp"
+            android:adjustViewBounds="true"
+            android:scaleType="centerCrop"
+            android:src="@drawable/secoundd"
+            app:shapeAppearanceOverlay="@style/RoundImageView" />
+
+        <com.google.android.material.imageview.ShapeableImageView
+            android:id="@+id/videoView3"
+            android:layout_width="match_parent"
+            android:layout_height="220dp"
+            android:adjustViewBounds="true"
+            android:scaleType="centerCrop"
+            android:src="@drawable/third"
+            app:shapeAppearanceOverlay="@style/RoundImageView" />
+    </ViewFlipper>
+
+    <!-- Menu Text -->
+    <LinearLayout
+        android:id="@+id/menulayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/viewFlipper">
+
+        <TextView
+            android:id="@+id/txtmenu"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:layout_marginLeft="10dp"
+            android:layout_marginRight="10dp"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/edittext_background"
+            android:fontFamily="@font/alkalami"
+            android:gravity="center"
+            android:text="What's on your mind?"
+            android:textColor="@color/font"
+            android:textSize="30sp" />
+    </LinearLayout>
+
+    <!-- Category RecyclerView -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/menulayout"
+        android:layout_margin="10dp"
+        android:clipToPadding="false"
+        android:paddingBottom="5dp"
+        android:scrollbars="vertical"
+        tools:listitem="@layout/item_category" />
+
+</RelativeLayout>

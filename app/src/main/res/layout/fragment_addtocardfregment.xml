@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@color/white"
+    tools:context=".addtocardfregment">
+
+    <!-- Header Title -->
+    <TextView
+        android:id="@+id/favoritesTitle"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_gravity="center"
+        android:gravity="center"
+        android:layout_marginTop="50dp"
+        android:fontFamily="@font/alkalami"
+        android:paddingBottom="10dp"
+        android:text="Your Cart"
+        android:textColor="@color/font"
+        android:textSize="30sp"
+        android:textStyle="bold" />
+
+    <!-- Empty Cart View -->
+    <LinearLayout
+        android:id="@+id/emptyCartLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:visibility="gone">
+
+    <!-- Empty Favorites Image -->
+    <ImageView
+        android:id="@+id/imageViewNoCart"
+        android:layout_width="150dp"
+        android:layout_height="150dp"
+        android:src="@drawable/cartempty"
+        android:layout_marginTop="90dp"
+        android:layout_gravity="center" />
+
+    <TextView
+        android:id="@+id/textViewNoCart"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Your cart is empty !"
+        android:fontFamily="@font/alkalami"
+        android:textColor="@color/font"
+        android:textSize="25sp"
+        android:textStyle="bold"
+        android:layout_gravity="center"
+        android:padding="10dp"/>
+
+    <TextView
+        android:id="@+id/textViewNoCartt"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="But is easy to fix ! Add prodect to cart and enjoy out tasty food..."
+        android:textSize="12sp"
+        android:layout_gravity="center"
+        android:textColor="@color/font"
+        android:gravity="center"
+        android:layout_marginLeft="40dp"
+        android:layout_marginRight="40dp"
+        android:layout_centerInParent="true" />
+
+    </LinearLayout>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/cartRecyclerView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:scrollbars="vertical" />
+
+    <!-- Total Price -->
+    <TextView
+        android:id="@+id/tvTotalPrice"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Total : ₹ 0"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:gravity="end"
+        android:layout_marginLeft="10dp"
+        android:layout_marginRight="10dp"
+        android:layout_marginTop="10dp"
+        android:textColor="@color/white"
+        android:padding="8dp"
+        android:background="@drawable/rounded_corner_background"
+        android:visibility="gone"/>
+
+    <Button
+        android:id="@+id/paymentButton"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:layout_marginTop="12dp"
+        android:backgroundTint="@color/font"
+        android:textColor="@android:color/white"
+        android:textStyle="bold"
+        android:textSize="18dp"
+        android:layout_margin="20dp"
+        android:text="Make Payment"
+        android:visibility="gone"
+        />
+
+</LinearLayout>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Item Spacing -->
+    <dimen name="item_spacing">5dp</dimen>
+
+    <!-- Spacing -->
+    <dimen name="spacing_tiny">4dp</dimen>
+    <dimen name="spacing_small">8dp</dimen>
+    <dimen name="spacing_medium">16dp</dimen>
+    <dimen name="spacing_large">24dp</dimen>
+    <dimen name="spacing_xlarge">32dp</dimen>
+
+    <!-- Text Sizes -->
+    <dimen name="text_size_tiny">10sp</dimen>
+    <dimen name="text_size_small">12sp</dimen>
+    <dimen name="text_size_medium">16sp</dimen>
+    <dimen name="text_size_large">20sp</dimen>
+
+    <!-- Icon Sizes -->
+    <dimen name="icon_small">18dp</dimen>
+    <dimen name="icon_medium">24dp</dimen>
+    <dimen name="icon_large">50dp</dimen>
+
+    <!-- Component Sizes -->
+    <dimen name="card_corner_radius">12dp</dimen>
+    <dimen name="card_elevation">4dp</dimen>
+    <dimen name="button_height">56dp</dimen>
+    <dimen name="button_corner_radius">8dp</dimen>
+    <dimen name="touch_target_min">48dp</dimen>
+    <dimen name="legend_indicator_size">16dp</dimen>
+
+    <dimen name="table_corner_radius">8dp</dimen>
+    <dimen name="table_card_elevation">2dp</dimen>
+    <dimen name="table_item_min_height">80dp</dimen>
+    <dimen name="table_icon_size">24dp</dimen>
+    <dimen name="icon_tiny">12dp</dimen>
+    <dimen name="status_indicator_size">8dp</dimen>
+    <dimen name="selection_check_size">20dp</dimen>
+</resources>

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@color/white"
+    tools:context=".PrintBillActivity">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="57dp"
+        android:text="Bill Receipt"
+        android:textSize="29sp"
+        android:textStyle="bold"
+        android:textColor="@color/black"
+        android:layout_gravity="center"
+        android:fontFamily="@font/alkalami"
+        android:paddingBottom="10dp"/>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:background="@drawable/spinner_border">
+
+        <TextView
+            android:id="@+id/tvBillDetails"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Bill details will appear here"
+            android:textStyle="bold"
+            android:fontFamily="@font/alkalami"
+            android:textSize="17sp"
+            android:textColor="@color/black"/>
+    </ScrollView>
+
+    <Button
+        android:id="@+id/btnPrint"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Print Bill"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="@android:color/white"
+        android:backgroundTint="@color/font"
+        android:padding="12dp"
+        android:layout_marginTop="16dp"/>
+
+</LinearLayout>

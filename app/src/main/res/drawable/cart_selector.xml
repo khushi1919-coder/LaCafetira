@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Selected (Item added to cart) -->
+    <item android:state_selected="true" android:drawable="@drawable/ic_cart_filled" />
+    <!-- Default (Item not in cart) -->
+    <item android:drawable="@drawable/ic_cart_outline" />
+</selector>

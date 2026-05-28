@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="#FBE8C7"
+    tools:context=".AddToppingsActivity">
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cardView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="25dp"
+        android:layout_gravity="center"
+        android:layout_centerInParent="true"
+        app:cardBackgroundColor="@color/cardview"
+        app:cardCornerRadius="20dp"
+        app:cardElevation="0dp">
+
+        <!-- ScrollView for scrolling content -->
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:scrollbars="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp"
+            android:gravity="center">
+
+            <!-- Insert Toppings Heading -->
+            <TextView
+                android:id="@+id/tvLogin"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/alkalami"
+                android:singleLine="true"
+                android:focusable="true"
+                android:focusableInTouchMode="true"
+                android:text="Insert Toppings ...."
+                android:textColor="@color/font"
+                android:textSize="30sp"
+                android:textStyle="bold" />
+
+    <!-- Spinner for selecting subcategory -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:fontFamily="@font/alkalami"
+        android:paddingBottom="8dp"
+        android:text="Select Subcategory"
+        android:textColor="@color/font"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+
+    <Spinner
+        android:id="@+id/spinnerSubcategory"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/spinner_border"
+        android:padding="10dp"
+        android:layout_marginTop="10dp"
+        android:textColor="@color/font"
+        android:gravity="center_vertical"/>
+
+    <EditText
+        android:id="@+id/etToppingName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:textColor="@color/font"
+        android:textColorHint="@color/font"
+        android:background="@drawable/spinner_border"
+        android:hint="Enter Topping Name"/>
+
+    <EditText
+        android:id="@+id/etToppingPrice"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="@color/font"
+        android:layout_marginTop="10dp"
+        android:background="@drawable/spinner_border"
+        android:textColorHint="@color/font"
+        android:inputType="numberDecimal"
+        android:hint="Enter Price"/>
+
+    <Button
+        android:id="@+id/btnAddTopping"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:backgroundTint="@color/font"
+        android:textColor="@color/white"
+        android:text="Add Topping"/>
+
+        </LinearLayout>
+
+        </ScrollView>
+
+    </androidx.cardview.widget.CardView>
+
+</LinearLayout>

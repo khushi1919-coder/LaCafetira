@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "243494283357",
+    "firebase_url": "https://finallacafetria-default-rtdb.firebaseio.com",
+    "project_id": "finallacafetria",
+    "storage_bucket": "finallacafetria.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:243494283357:android:c59e9d7dc59d9c672d85b4",
+        "android_client_info": {
+          "package_name": "com.example.lacafeteriaa"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "243494283357-4nosa94b45o32ni59sr347gita35iibs.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.lacafeteriaa",
+            "certificate_hash": "199385c8d822d5a26b60216303b1a0176b9e325e"
+          }
+        },
+        {
+          "client_id": "243494283357-mfsrsbk6el3oilsoqisfo8u7soi997v9.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAhMLd47WG6rcrin4HDQ6KzrxjbtgzXZbY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "243494283357-mfsrsbk6el3oilsoqisfo8u7soi997v9.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

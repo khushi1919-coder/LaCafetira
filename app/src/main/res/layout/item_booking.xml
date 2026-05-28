@@ -1,0 +1,62 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_booking_card"
+    android:elevation="4dp"
+    android:layout_margin="8dp">
+
+    <!-- Table Number -->
+    <TextView
+        android:id="@+id/tvTable"
+        android:text="Table: "
+        android:textStyle="bold"
+        android:textColor="@color/black"
+        android:textSize="18sp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="6dp"/>
+
+    <!-- User Name -->
+    <TextView
+        android:id="@+id/tvUser"
+        android:text="Name: "
+        android:textColor="@color/black"
+        android:textSize="16sp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="2dp"/>
+
+    <!-- Email -->
+    <TextView
+        android:id="@+id/tvEmail"
+        android:text="Email: "
+        android:textColor="@color/font"
+        android:textSize="14sp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="2dp"/>
+
+    <!-- Phone -->
+    <TextView
+        android:id="@+id/tvPhone"
+        android:text="Phone: "
+        android:textColor="@color/font"
+        android:textSize="14sp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="6dp"/>
+
+    <!-- Date & Time -->
+    <TextView
+        android:id="@+id/tvDateTime"
+        android:text="Date: | Time:"
+        android:textColor="@color/black"
+        android:textStyle="italic"
+        android:textSize="15sp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"/>
+
+</LinearLayout>

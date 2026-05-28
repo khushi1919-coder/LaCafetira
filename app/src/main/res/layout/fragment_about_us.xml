@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_marginTop="62dp"
+    android:layout_marginBottom="57dp"
+    android:scrollbars="none"
+    tools:context=".AboutUsFragment">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal">
+
+        <!-- Cafe Logo -->
+        <ImageView
+            android:id="@+id/cafe_logo"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:src="@drawable/lphooo22"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- Cafe Name -->
+        <TextView
+            android:id="@+id/cafe_name"
+            android:layout_width="wrap_content"
+            android:layout_height="50dp"
+            android:fontFamily="@font/alkalami"
+            android:text="La Cafeteria Café"
+            android:textColor="@color/black"
+            android:textSize="25sp"
+            android:textStyle="bold" />
+
+        <!-- Image Slider -->
+        <androidx.viewpager2.widget.ViewPager2
+            android:id="@+id/viewPager"
+            android:layout_width="match_parent"
+            android:layout_height="300dp"
+            android:layout_marginTop="12dp"/>
+
+        <!-- About Cafe -->
+        <TextView
+            android:id="@+id/cafe_heading"
+            android:layout_width="wrap_content"
+            android:layout_height="50dp"
+            android:text="About Us"
+            android:fontFamily="@font/alkalami"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:textColor="@android:color/black"
+            android:layout_marginTop="12dp"/>
+
+        <TextView
+            android:id="@+id/cafe_description"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Welcome to La Cafeteria Cafe – a place where coffee meets comfort. Step into our warm and inviting space, designed to give you the perfect blend of relaxation and indulgence. Whether you're here for a morning espresso, an afternoon treat, or a late-night conversation over a cup of hot chocolate, we promise an experience you won’t forget. \n\nAt La Cafeteria , we take pride in serving the finest, hand-picked coffee beans, freshly brewed to perfection. Pair it with our homemade pastries, healthy sandwiches, or decadent desserts – all made with love. More than just a café, we are a community where friendships are built, ideas are shared, and moments turn into memories. \n\nCome in, grab your favorite drink, find a cozy corner, and make yourself at home!"
+            android:textSize="15sp"
+            android:layout_marginLeft="10dp"
+            android:layout_marginRight="10dp"
+            android:fontFamily="@font/alkalami"
+            android:textAlignment="center"
+            android:textColor="@android:color/darker_gray"
+            android:layout_marginTop="8dp"/>
+
+
+        <!-- Our Specialties -->
+        <TextView
+            android:id="@+id/specialties_heading"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Our Specialties"
+            android:fontFamily="@font/alkalami"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="@android:color/black"
+            android:layout_marginTop="12dp"/>
+
+        <TextView
+            android:id="@+id/specialties_text"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="☕ Handcrafted Coffee: Made from the finest coffee beans, ensuring rich flavor in every sip. \n\n🍰 Homemade Delights: From buttery croissants to mouth-watering cheesecakes, our desserts are baked fresh daily. \n\n🥪 Gourmet Sandwiches: Healthy, delicious, and made with fresh ingredients for the perfect meal. \n\n🎵 Cozy Ambiance: Enjoy a warm and inviting atmosphere with soft lighting and relaxing music. \n\n💻 Work and Study Friendly: Free high-speed WiFi, comfortable seating, and charging stations for an uninterrupted experience."
+            android:textSize="15sp"
+            android:layout_marginLeft="10dp"
+            android:layout_marginRight="10dp"
+            android:fontFamily="@font/alkalami"
+            android:textAlignment="center"
+            android:textColor="@android:color/darker_gray"
+            android:layout_marginTop="4dp"/>
+
+        <TextView
+            android:id="@+id/why_choose_us_heading"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Why Choose Us?"
+            android:fontFamily="@font/alkalami"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="@android:color/black"
+            android:layout_marginTop="12dp"/>
+
+        <TextView
+            android:id="@+id/why_choose_us_text"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="✔️ Freshly brewed coffee made from premium beans.\n✔️ A peaceful and cozy environment to relax or work.\n✔️ Friendly staff dedicated to making your visit special.\n✔️ Convenient location with easy accessibility.\n✔️ Regular events and live music nights to keep things exciting!"
+            android:textSize="15sp"
+            android:layout_marginLeft="10dp"
+            android:layout_marginRight="10dp"
+            android:fontFamily="@font/alkalami"
+            android:textAlignment="center"
+            android:textColor="@android:color/darker_gray"
+            android:layout_marginTop="4dp"/>
+
+
+        <!-- Opening Hours -->
+        <TextView
+            android:id="@+id/opening_hours_heading"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Opening Hours"
+            android:fontFamily="@font/alkalami"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="@android:color/black"
+            android:layout_marginTop="12dp"/>
+
+        <TextView
+            android:id="@+id/opening_hours_text"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="📅 Monday - Friday: 8:00 AM - 10:00 PM\n📅 Saturday - Sunday: 9:00 AM - 11:00 PM\n🎶 Live Music Nights: Every Friday and Saturday at 7:00 PM"
+            android:textSize="15sp"
+            android:layout_marginLeft="10dp"
+            android:layout_marginRight="10dp"
+            android:fontFamily="@font/alkalami"
+            android:textAlignment="center"
+            android:textColor="@android:color/darker_gray"
+            android:layout_marginTop="4dp"/>
+
+        <!-- Google Maps Button -->
+        <Button
+            android:id="@+id/btn_open_map"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Find Us on Maps"
+            android:backgroundTint="@color/font"
+            android:textColor="@android:color/white"
+            android:layout_marginTop="8dp"/>
+
+        <!-- Social Media Links -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginTop="8dp">
+
+            <ImageView
+                android:id="@+id/facebook_icon"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:src="@drawable/facebookcontact"/>
+
+            <ImageView
+                android:id="@+id/instagram_icon"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:src="@drawable/instagram"/>
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>

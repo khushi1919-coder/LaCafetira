@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="background">#311807</color>
+    <color name="cardview">#DDFFFFFF</color>
+    <color name="cardview1">#FFFFFF</color>
+
+    <color name="font">#311807</color>
+
+    <color name="dialogBackground">#DDFFFFFF</color> <!-- Light gray or your preferred color -->
+    <color name="red">#D32F2F</color>  <!-- Red for "Yes" button -->
+    <color name="gray">#DDFFFFFF</color>
+
+    <color name="selected_color">#FFFFFF</color>  <!-- Blue -->
+    <color name="unselected_color">#757575</color>  <!-- Gray -->
+    <color name="colorPrimary">#311807</color>
+
+    <color name="gray_light">#757575</color>
+
+    <!-- Primary Colors -->
+
+    <color name="primary_variant">#3700B3</color>
+
+    <!-- Background Colors -->
+    <color name="background_light">#F8F9FA</color>
+    <color name="surface_color">#FFFFFF</color>
+
+    <!-- Text Colors -->
+
+    <color name="text_disabled">#BDBDBD</color>
+
+    <!-- State Colors -->
+    <color name="table_available">#E8F5E8</color>
+    <color name="table_selected">#E3F2FD</color>
+    <color name="table_booked">#EEEEEE</color>
+    <color name="table_available_border">#4CAF50</color>
+    <color name="table_selected_border">@color/font</color>
+    <color name="table_booked_border">#9E9E9E</color>
+
+    <!-- Utility Colors -->
+    <color name="divider_color">#E0E0E0</color>
+    <color name="white_alpha_80">#CCFFFFFF</color>
+    <color name="button_ripple_color">#33FFFFFF</color>
+
+    <color name="table_icon_tint">#757575</color>
+    <color name="table_text_color">#212121</color>
+    <color name="capacity_icon_tint">#9E9E9E</color>
+    <color name="capacity_text_color">#757575</color>
+    <color name="table_available_bg">#FFFFFF</color>
+    <color name="table_selected_bg">#E3F2FD</color>
+    <color name="table_booked_bg">#F5F5F5</color>
+    <color name="selection_overlay">#1976D2</color>
+    <color name="selection_overlay_alpha">#331976D2</color>
+
+    <!-- Add these colors to your res/values/colors.xml file -->
+
+    <!-- Button State Colors -->
+    <color name="button_normal_bg">#6200EE</color>           <!-- Primary brand color -->
+    <color name="button_pressed_bg">#3700B3</color>          <!-- Darker shade when pressed -->
+    <color name="button_focused_bg">#6200EE</color>          <!-- Same as normal but with stroke -->
+    <color name="button_selected_bg">#5500CC</color>         <!-- Slightly different shade when selected -->
+    <color name="button_disabled_bg">#BDBDBD</color>         <!-- Gray for disabled state -->
+
+    <!-- Button Stroke Colors -->
+    <color name="button_focused_stroke">#03DAC5</color>      <!-- Accent color for focus outline -->
+
+    <!-- Button Text Colors -->
+    <color name="button_text_normal">#FFFFFF</color>         <!-- White text for normal state -->
+    <color name="button_text_disabled">#FFFFFF</color>       <!-- White text for disabled (on gray bg) -->
+
+
+    <!-- Alternative Button Variants (Optional) -->
+    <!-- If you want gradient buttons -->
+    <color name="button_gradient_start">#6200EE</color>
+    <color name="button_gradient_end">#3700B3</color>
+
+    <!-- If you want outlined buttons -->
+    <color name="button_outline_normal">#6200EE</color>
+    <color name="button_outline_pressed">#3700B3</color>
+    <color name="button_outline_bg">@android:color/transparent</color>
+
+    <color name="primary_color">@color/font</color>
+    <color name="accent_color">@color/font</color>
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#404040</color>
+
+    <color name="availableColor">#4CAF50</color> <!-- Green -->
+    <color name="selectedColor">#FFC107</color> <!-- Amber -->
+    <color name="bookedColor">#F44336</color> <!-- Red -->
+
+
+
+
+    <color name="card_background">#FFFFFF</color>
+
+
+</resources>

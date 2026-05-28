@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Available State -->
+    <item android:state_enabled="true" android:state_selected="false">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/table_available_bg" />
+            <corners android:radius="@dimen/table_corner_radius" />
+            <stroke
+                android:width="1dp"
+                android:color="@color/divider_color" />
+        </shape>
+    </item>
+
+    <!-- Selected State -->
+    <item android:state_selected="true">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/table_selected_bg" />
+            <corners android:radius="@dimen/table_corner_radius" />
+            <stroke
+                android:width="2dp"
+                android:color="@color/table_selected_border" />
+        </shape>
+    </item>
+
+    <!-- Disabled/Booked State -->
+    <item android:state_enabled="false">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/table_booked_bg" />
+            <corners android:radius="@dimen/table_corner_radius" />
+            <stroke
+                android:width="1dp"
+                android:color="@color/table_booked_border" />
+        </shape>
+    </item>
+</selector>

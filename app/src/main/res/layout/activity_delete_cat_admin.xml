@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FBE8C7"
+    tools:context=".delete_cat_admin">
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cardView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="25dp"
+        android:layout_centerInParent="true"
+        app:cardBackgroundColor="@color/cardview"
+        app:cardCornerRadius="20dp"
+        app:cardElevation="0dp">
+
+        <!-- ScrollView -->
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:scrollbars="vertical">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="20dp"
+                android:gravity="center">
+
+                <!-- Delete Heading -->
+                <TextView
+                    android:id="@+id/tvLogin"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/alkalami"
+                    android:text="Delete Categories..."
+                    android:textColor="@color/font"
+                    android:textSize="30sp"
+                    android:textStyle="bold" />
+
+                <!-- Label -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="40dp"
+                    android:fontFamily="@font/alkalami"
+                    android:paddingBottom="8dp"
+                    android:text="Select Category for Delete"
+                    android:layout_marginLeft="5dp"
+                    android:textColor="@color/font"
+                    android:textSize="20sp"
+                    android:textStyle="bold" />
+
+                <!-- Spinner -->
+                <Spinner
+                    android:id="@+id/spinnerDeleteCategory"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:padding="12dp"
+                    android:background="@drawable/spinner_border"
+                    android:spinnerMode="dropdown"
+                    android:layout_centerHorizontal="true" />
+
+                <!-- Delete Category Button -->
+                <Button
+                    android:id="@+id/btndtCategory"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Delete Category"
+                    android:textSize="16sp"
+                    android:layout_marginTop="24dp"
+                    android:backgroundTint="@color/ic_launcher_background"
+                    android:textColor="@android:color/white"
+                    android:padding="12dp"
+                    android:layout_centerHorizontal="true" />
+
+            </LinearLayout>
+        </ScrollView>
+    </androidx.cardview.widget.CardView>
+</RelativeLayout>

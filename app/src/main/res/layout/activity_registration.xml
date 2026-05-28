@@ -1,0 +1,345 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/mahiiiii"
+    tools:context=".Registration">
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cardView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_margin="20dp"
+        android:layout_centerInParent="true"
+        app:cardBackgroundColor="@color/cardview"
+        app:cardCornerRadius="20dp"
+        app:cardElevation="0dp">
+
+        <!-- ScrollView added here -->
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:fillViewport="true"
+            android:scrollbars="vertical">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="20dp"
+                android:gravity="center_horizontal">
+
+                <!-- Coffee Image -->
+                <com.google.android.material.imageview.ShapeableImageView
+                    android:id="@+id/ivCoffeeImage"
+                    android:layout_width="148dp"
+                    android:layout_height="123dp"
+                    android:layout_marginTop="20dp"
+                    android:contentDescription="Coffee Art"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/mahek"
+                    app:shapeAppearance="@style/CornerCut" />
+
+                <!-- Register Heading -->
+                <TextView
+                    android:id="@+id/tvLogin"
+                    android:layout_width="wrap_content"
+                    android:layout_height="55dp"
+                    android:fontFamily="@font/alkalami"
+                    android:text="Registration"
+                    android:textColor="@color/font"
+                    android:textSize="30sp"
+                    android:textStyle="bold" />
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/regfname"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                    app:boxCornerRadiusTopStart="10dp"
+                    app:boxCornerRadiusBottomEnd="10dp"
+                    app:boxCornerRadiusBottomStart="10dp"
+                    app:boxCornerRadiusTopEnd="10dp"
+                    app:cursorColor="@color/font"
+                    android:textColorHint="@color/font"
+                    app:boxStrokeWidth="2dp"
+                    app:boxStrokeColor="@color/font"
+                    android:hint="Full Name"
+                    app:hintTextColor="@color/font">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/textInputEditText"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:contentDescription="Primary full name input field"
+                        android:drawableEnd="@drawable/baseline_person_24"
+                        style="@style/ThemeOverlay.Material3.TextInputEditText.OutlinedBox"
+                        android:inputType="text"
+                        android:textColor="@color/font"
+                        android:textColorHint="#311807"
+                        tools:ignore="EditableContentDescCheck" />
+
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/reguname"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                    app:boxCornerRadiusTopStart="10dp"
+                    app:boxCornerRadiusBottomEnd="10dp"
+                    app:boxCornerRadiusBottomStart="10dp"
+                    app:boxCornerRadiusTopEnd="10dp"
+                    app:cursorColor="@color/font"
+                    android:textColorHint="@color/font"
+                    app:boxStrokeWidth="2dp"
+                    app:boxStrokeColor="@color/font"
+                    android:hint="User Name"
+                    app:hintTextColor="@color/font">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/textInputEditText2"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:contentDescription="Primary user name input field"
+                        android:drawableEnd="@drawable/baseline_person_24"
+                        android:inputType="text"
+                        android:textColor="@color/font"
+                        android:textColorHint="@color/font"
+                        tools:ignore="EditableContentDescCheck" />
+
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/regpno"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                    app:boxCornerRadiusTopStart="10dp"
+                    app:boxCornerRadiusBottomEnd="10dp"
+                    app:boxCornerRadiusBottomStart="10dp"
+                    app:boxCornerRadiusTopEnd="10dp"
+                    app:cursorColor="@color/font"
+                    android:textColorHint="@color/font"
+                    app:boxStrokeWidth="2dp"
+                    app:prefixText="+91"
+                    app:prefixTextColor="@color/font"
+                    app:boxStrokeColor="@color/font"
+                    android:hint="Phone no"
+                    app:hintTextColor="@color/font">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/textInputEditText3"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:contentDescription="Primary phone no input field"
+                        android:drawableEnd="@drawable/baseline_phone_24"
+                        android:inputType="phone"
+                        android:maxLength="10"
+                        android:textColor="@color/font"
+                        android:textColorHint="@color/font"
+                        tools:ignore="EditableContentDescCheck" />
+
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/regemail"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                    app:boxCornerRadiusTopStart="10dp"
+                    app:boxCornerRadiusBottomEnd="10dp"
+                    app:boxCornerRadiusBottomStart="10dp"
+                    app:boxCornerRadiusTopEnd="10dp"
+                    app:cursorColor="@color/font"
+                    android:textColorHint="@color/font"
+                    app:boxStrokeWidth="2dp"
+                    app:boxStrokeColor="@color/font"
+                    android:hint="Email"
+                    app:hintTextColor="@color/font">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/textInputEditText4"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:contentDescription="Primary email input field"
+                        android:drawableEnd="@drawable/baseline_email_24"
+                        android:inputType="textEmailAddress"
+                        android:textColor="@color/font"
+                        android:textColorHint="@color/font"
+                        tools:ignore="EditableContentDescCheck" />
+
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/regpass"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                    app:boxCornerRadiusTopStart="10dp"
+                    app:boxCornerRadiusBottomEnd="10dp"
+                    app:boxCornerRadiusBottomStart="10dp"
+                    app:boxCornerRadiusTopEnd="10dp"
+                    app:cursorColor="@color/font"
+                    app:boxStrokeWidth="2dp"
+                    android:textColorHint="@color/font"
+                    app:boxStrokeColor="@color/font"
+                    app:endIconMode="password_toggle"
+                    app:endIconTint="@color/font"
+                    android:hint="Password"
+                    app:hintTextColor="@color/font">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/textInputEditText5"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:inputType="textPassword"
+                        android:textColorHint="@color/font"
+                        android:textColor="@color/font"
+                        android:contentDescription="Primary password input field" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+
+
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="34dp"
+                    android:layout_gravity="left"
+                    android:layout_marginLeft="5dp"
+                    android:fontFamily="@font/alkalami"
+                    android:layout_marginTop="5dp"
+                    android:text="Select Gender :"
+                    android:textColor="@color/font"
+                    android:textSize="18sp"
+                    android:textStyle="bold" />
+
+                <RadioGroup
+                    android:id="@+id/rgroup"
+                    android:layout_width="match_parent"
+                    android:layout_height="41dp"
+                    android:layout_marginBottom="15dp"
+                    android:orientation="horizontal">
+
+                    <RadioButton
+                        android:id="@+id/radiouser"
+                        android:layout_width="wrap_content"
+                        android:layout_height="match_parent"
+                        android:layout_gravity="left"
+                        android:buttonTint="#311807"
+                        android:fontFamily="@font/alkalami"
+                        android:padding="4dp"
+                        app:buttonTint="#311807"
+                        android:text="Male"
+                        android:textColor="#311807"
+                        android:textSize="18sp" />
+
+                    <RadioButton
+                        android:id="@+id/radioadmin"
+                        android:layout_width="wrap_content"
+                        android:layout_height="match_parent"
+                        android:buttonTint="#632E14"
+                        android:fontFamily="@font/alkalami"
+                        android:padding="4dp"
+                        android:text="Female"
+                        app:buttonTint="#311807"
+                        android:textAlignment="center"
+                        android:textColor="#311807"
+                        android:textSize="18sp" />
+                </RadioGroup>
+
+                <!-- CAPTCHA Display -->
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/tvCaptchaLayout"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="5dp"
+                    android:hint="Generated CAPTCHA"
+                    app:boxCornerRadiusTopStart="10dp"
+                    app:boxCornerRadiusBottomEnd="10dp"
+                    app:boxCornerRadiusBottomStart="10dp"
+                    app:boxCornerRadiusTopEnd="10dp"
+                    app:boxStrokeWidth="2dp"
+                    app:endIconMode="custom"
+                    app:endIconDrawable="@drawable/baseline_360_24"
+                    app:endIconContentDescription="Refresh CAPTCHA"
+                    app:endIconTint="@color/font"
+                    android:textColorHint="@color/font"
+                    android:outlineSpotShadowColor="@color/font"
+                    app:boxStrokeColor="@color/font"
+                    app:hintTextColor="@color/font">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/tvCaptcha"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:focusable="false"
+                        android:inputType="none"
+                        android:textColor="@color/font"
+                        android:textColorHint="#311807" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <!-- CAPTCHA Input with Refresh Icon -->
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/etCaptchaInputLayout"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    app:boxCornerRadiusTopStart="10dp"
+                    app:boxCornerRadiusBottomEnd="10dp"
+                    app:boxCornerRadiusBottomStart="10dp"
+                    app:boxCornerRadiusTopEnd="10dp"
+                    android:hint="Enter CAPTCHA"
+                    app:boxStrokeWidth="2dp"
+                    android:textColorHint="@color/font"
+                    app:boxStrokeColor="@color/font"
+                    app:hintTextColor="@color/font">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/etCaptchaInput"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:inputType="text"
+                        android:textColor="@color/font"
+                        android:textColorHint="#311807" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+
+                <Button
+                    android:id="@+id/btnLogin"
+                    android:layout_width="match_parent"
+                    android:layout_height="55dp"
+                    android:layout_gravity="center"
+                    android:backgroundTint="@color/background"
+                    android:fontFamily="@font/alkalami"
+                    android:gravity="center"
+                    android:layout_marginTop="20dp"
+                    android:text="Register"
+                    android:textColor="#ffffff"
+                    android:textSize="19sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/tvSignIp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:layout_marginTop="7dp"
+                    android:fontFamily="@font/alkalami"
+                    android:text="Do have already an account ? Sign In"
+                    android:textColor="@color/font"
+                    android:textSize="18sp"
+                    android:textStyle="bold" />
+
+
+            </LinearLayout>
+
+        </ScrollView>
+
+    </androidx.cardview.widget.CardView>
+
+</RelativeLayout>

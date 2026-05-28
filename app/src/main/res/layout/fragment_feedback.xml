@@ -1,0 +1,242 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#B4B4B4"
+    android:padding="16dp"
+    tools:context=".FeedbackFragment">
+
+    <!-- Card for Feedback -->
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:cardCornerRadius="24dp"
+        app:cardElevation="8dp"
+        app:cardBackgroundColor="@color/cardview"
+        android:padding="24dp"
+        android:layout_centerInParent="true">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <!-- Feedback Title -->
+            <TextView
+                android:id="@+id/tvTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="50dp"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="10dp"
+                android:fontFamily="@font/alkalami"
+                android:text="How are you feeling ?"
+                android:textColor="#333333"
+                android:textSize="25sp"
+                android:textStyle="bold" />
+
+            <!-- Subtitle -->
+            <TextView
+                android:id="@+id/tvSubtitle"
+                android:layout_width="wrap_content"
+                android:layout_height="30dp"
+                android:text="Your input helps us improve our service."
+                android:textSize="14sp"
+                android:textColor="#777777"
+                android:fontFamily="@font/alkalami"
+                android:textStyle="bold"
+                android:layout_below="@id/tvTitle"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="6dp"/>
+
+            <!-- Emoji Selection -->
+            <LinearLayout
+                android:id="@+id/emojiContainer"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_below="@id/tvSubtitle"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="18dp">
+
+                <!-- Angry Emoji -->
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:layout_margin="8dp">
+
+                    <TextView
+                        android:id="@+id/emoji1"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="😡"
+                        android:textSize="36sp"
+                        android:gravity="center"/>
+
+                    <TextView
+                        android:id="@+id/tvEmoji1"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Angry"
+                        android:textSize="12sp"
+                        android:fontFamily="@font/alkalami"                        android:textStyle="bold"
+                        android:textColor="@color/font"
+                        android:gravity="center"
+                        android:visibility="gone"/>
+                </LinearLayout>
+
+                <!-- Sad Emoji -->
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:layout_margin="8dp">
+
+                    <TextView
+                        android:id="@+id/emoji2"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="😞"
+                        android:textSize="36sp"
+                        android:gravity="center"/>
+
+                    <TextView
+                        android:id="@+id/tvEmoji2"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Sad"
+                        android:textSize="12sp"
+                        android:fontFamily="@font/alkalami"
+                        android:textStyle="bold"
+                        android:textColor="@color/font"
+                        android:gravity="center"
+                        android:visibility="gone"/>
+                </LinearLayout>
+
+                <!-- Neutral Emoji -->
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:layout_margin="8dp">
+
+                    <TextView
+                        android:id="@+id/emoji3"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="😐"
+                        android:textSize="36sp"
+                        android:gravity="center"/>
+
+                    <TextView
+                        android:id="@+id/tvEmoji3"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Neutral"
+                        android:textSize="12sp"
+                        android:fontFamily="@font/alkalami"
+                        android:textStyle="bold"
+                        android:textColor="@color/font"
+                        android:gravity="center"
+                        android:visibility="gone"/>
+                </LinearLayout>
+
+                <!-- Happy Emoji -->
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:layout_margin="8dp">
+
+                    <TextView
+                        android:id="@+id/emoji4"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="😊"
+                        android:textSize="36sp"
+                        android:gravity="center"/>
+
+                    <TextView
+                        android:id="@+id/tvEmoji4"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Happy"
+                        android:textSize="12sp"
+                        android:fontFamily="@font/alkalami"
+                        android:textStyle="bold"
+                        android:textColor="@color/font"
+                        android:gravity="center"
+                        android:visibility="gone"/>
+                </LinearLayout>
+
+                <!-- Excellent Emoji -->
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:layout_margin="8dp">
+
+                    <TextView
+                        android:id="@+id/emoji5"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="😍"
+                        android:textSize="36sp"
+                        android:gravity="center"/>
+
+                    <TextView
+                        android:id="@+id/tvEmoji5"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Excellent"
+                        android:textSize="12sp"
+                        android:fontFamily="@font/alkalami"
+                        android:textStyle="bold"
+                        android:textColor="@color/font"
+                        android:gravity="center"
+                        android:visibility="gone"/>
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <!-- Comment Input -->
+            <EditText
+                android:id="@+id/etComment"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Add a Comment..."
+                android:padding="15dp"
+                android:layout_below="@id/emojiContainer"
+                android:gravity="top"
+                android:layout_marginLeft="20dp"
+                android:layout_marginRight="20dp"
+                android:textSize="14sp"
+                android:inputType="textMultiLine"
+                android:textColor="@color/font"
+                android:textColorHint="@color/font"
+                android:minHeight="100dp"
+                android:background="@drawable/rounded_edittext"/>
+
+            <!-- Submit Button -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnSubmitFeedback"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/etComment"
+                android:layout_margin="20dp"
+                android:backgroundTint="#2A0F0A"
+                android:text="Submit Now"
+                android:textColor="@android:color/white"
+                android:textSize="16sp"
+                app:cornerRadius="50dp" />
+        </RelativeLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+</RelativeLayout>

@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_margin="8dp"
+    app:cardCornerRadius="16dp"
+    app:cardElevation="8dp"
+    app:cardBackgroundColor="@android:color/white"
+    android:padding="12dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="8dp">
+
+        <!-- Image Container -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            app:cardElevation="6dp"
+            app:cardCornerRadius="16dp"
+            app:cardMaxElevation="8dp"
+            app:cardPreventCornerOverlap="true">
+
+            <ImageView
+                android:id="@+id/subcategoryImage"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:scaleType="centerCrop"
+                android:src="@drawable/placeholder_image" />
+        </androidx.cardview.widget.CardView>
+
+        <!-- Text Container with Favorite and Cart Icons -->
+        <RelativeLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:layout_marginLeft="9dp"
+            android:paddingStart="12dp">
+
+            <!-- Subcategory Name -->
+            <TextView
+                android:id="@+id/subcategoryName"
+                android:layout_width="match_parent"
+                android:layout_height="30dp"
+                android:fontFamily="@font/alkalami"
+                android:textColor="@color/font"
+                android:singleLine="true"
+                android:focusable="auto"
+                android:focusableInTouchMode="true"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:paddingEnd="100dp" /> <!-- Extra padding for icons -->
+
+            <!-- Icons Container (Favorite + Cart) -->
+            <LinearLayout
+                android:layout_width="80dp"
+                android:layout_height="40dp"
+                android:orientation="horizontal"
+                android:layout_alignParentEnd="true"
+                android:layout_marginLeft="5dp">
+
+                <!-- Favorite (Heart) Icon -->
+                <ImageButton
+                    android:id="@+id/RemovefavoriteIcon"
+                    android:layout_width="30dp"
+                    android:layout_height="30dp"
+                    android:layout_marginLeft="10dp"
+                    android:layout_marginTop="5dp"
+                    android:background="@drawable/favorite_icon_bg"
+                    android:padding="6dp"
+                    android:src="@drawable/heart_selector"
+                    android:scaleType="fitCenter"
+                    app:tooltipText="Add to Favorites" />
+
+                <!-- Add to Cart Button -->
+                <ImageButton
+                    android:id="@+id/btnAddToCart"
+                    android:layout_width="30dp"
+                    android:layout_height="30dp"
+                    android:background="@drawable/cart_icon_bg"
+                    android:padding="6dp"
+                    android:src="@drawable/cart_selector"
+                    android:layout_marginTop="5dp"
+                    android:scaleType="centerInside"
+                    app:tooltipText="Add to Cart"
+                    android:layout_marginStart="6dp" /> <!-- Spacing between buttons -->
+
+            </LinearLayout>
+
+            <!-- Subcategory Price -->
+            <TextView
+                android:id="@+id/subcategoryPrice"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/font"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:paddingTop="4dp"
+                android:text="Price: ₹0"
+                android:layout_below="@id/subcategoryName" />
+
+            <!-- Subcategory Description -->
+            <TextView
+                android:id="@+id/subcategoryDescription"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/font"
+                android:textSize="14sp"
+                android:ellipsize="end"
+                android:maxLines="2"
+                android:paddingTop="4dp"
+                android:text="Description not available."
+                android:layout_below="@id/subcategoryPrice" />
+
+        </RelativeLayout>
+
+    </LinearLayout>
+
+</androidx.cardview.widget.CardView>

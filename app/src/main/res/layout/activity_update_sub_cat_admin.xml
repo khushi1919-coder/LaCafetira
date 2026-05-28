@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FBE8C7"
+    tools:context=".update_sub_cat_admin">
+
+        <androidx.cardview.widget.CardView
+            android:id="@+id/cardView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="25dp"
+            android:layout_centerInParent="true"
+            app:cardBackgroundColor="@color/cardview"
+            app:cardCornerRadius="20dp"
+            app:cardElevation="0dp">
+
+            <!-- ScrollView for scrolling content -->
+            <ScrollView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:scrollbars="vertical">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="20dp"
+                    android:gravity="center">
+
+                    <!-- update Heading -->
+                    <TextView
+                        android:id="@+id/tvupdatesubcat"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/alkalami"
+                        android:singleLine="true"
+                        android:focusable="true"
+                        android:focusableInTouchMode="true"
+                        android:text="Update Subcategories..."
+                        android:textColor="@color/font"
+                        android:textSize="30sp"
+                        android:textStyle="bold" />
+
+                    <!-- Category Spinner -->
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Select Category"
+                        android:textColor="@color/font"
+                        android:fontFamily="@font/alkalami"
+                        android:textSize="20sp"
+                        android:paddingBottom="4dp"/>
+
+                    <Spinner
+                        android:id="@+id/categorySpinner"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/spinner_border"
+                        android:padding="10dp"
+                        android:textColor="@color/font"
+                        android:gravity="center_vertical"/>
+
+                    <!-- Fetch Subcategory Name -->
+                    <EditText
+                        android:id="@+id/fetchsubcategoryName"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:hint="Enter Subcategory Name and fetch"
+                        android:textColor="@color/font"
+                        android:textColorHint="@color/font"
+                        android:textSize="16sp"
+                        android:padding="12dp"
+                        android:background="@drawable/spinner_border"
+                        android:layout_marginTop="12dp"/>
+
+                    <!-- Subcategory Name -->
+                    <EditText
+                        android:id="@+id/updatesubcategoryName"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:hint="Enter new Subcategory Name"
+                        android:textColor="@color/font"
+                        android:textColorHint="@color/font"
+                        android:textSize="16sp"
+                        android:padding="12dp"
+                        android:background="@drawable/spinner_border"
+                        android:layout_marginTop="12dp"/>
+
+                    <!-- Price Field -->
+                    <EditText
+                        android:id="@+id/updatesubcategoryPrice"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:hint="Enter new Price"
+                        android:inputType="numberDecimal"
+                        android:textColor="@color/font"
+                        android:textColorHint="@color/font"
+                        android:textSize="16sp"
+                        android:padding="12dp"
+                        android:background="@drawable/spinner_border"
+                        android:layout_marginTop="12dp"/>
+
+                    <!-- Description Field -->
+                    <EditText
+                        android:id="@+id/updatesubcategoryDescription"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:hint="Enter new Description"
+                        android:inputType="textMultiLine"
+                        android:minLines="3"
+                        android:maxLines="5"
+                        android:textColor="@color/font"
+                        android:textColorHint="@color/font"
+                        android:textSize="16sp"
+                        android:padding="12dp"
+                        android:background="@drawable/spinner_border"
+                        android:layout_marginTop="12dp"/>
+
+                    <!-- Select Image Button -->
+                    <Button
+                        android:id="@+id/updateselectImageButton"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Select Image"
+                        android:textSize="16sp"
+                        android:textColor="@android:color/white"
+                        android:backgroundTint="@color/font"
+                        android:padding="12dp"
+                        android:layout_marginTop="16dp"/>
+
+                    <!-- Preview Image -->
+                    <ImageView
+                        android:id="@+id/updateimagePreview"
+                        android:layout_width="150dp"
+                        android:layout_height="150dp"
+                        android:layout_marginTop="12dp"
+                        android:scaleType="centerCrop"
+                        android:visibility="gone"/>
+
+                    <!-- Add Subcategory Button -->
+                    <Button
+                        android:id="@+id/updateSubcategoryButton"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Update Subcategory"
+                        android:textSize="16sp"
+                        android:textColor="@android:color/white"
+                        android:backgroundTint="@color/font"
+                        android:padding="12dp"
+                        android:layout_marginTop="16dp"/>
+
+                </LinearLayout>
+
+            </ScrollView>
+
+        </androidx.cardview.widget.CardView>
+
+</RelativeLayout>

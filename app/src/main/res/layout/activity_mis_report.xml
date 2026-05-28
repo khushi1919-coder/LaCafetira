@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@color/white"
+    tools:context=".MisReportActivity">
+
+    <TextView
+        android:id="@+id/tvTotalUsers"
+        android:layout_width="wrap_content"
+        android:layout_height="70dp"
+        android:text="MIS Report"
+        android:textSize="35sp"
+        android:layout_marginTop="50dp"
+        android:textStyle="bold"
+        android:textColor="@color/font"
+        android:fontFamily="@font/alkalami"
+        android:layout_gravity="center" />
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginTop="10dp">
+
+        <Button
+            android:id="@+id/btnSelectDate"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:padding="10dp"
+            android:backgroundTint="@color/font"
+            android:text=" Select Date "
+            android:textColor="@color/white" />
+
+        <TextView
+            android:id="@+id/tvSelectedDate"
+            android:layout_width="wrap_content"
+            android:layout_height="50dp"
+            android:layout_gravity="center"
+            android:layout_marginLeft="10dp"
+            android:padding="10dp"
+            android:fontFamily="@font/alkalami"
+            android:text="Selected Date: "
+            android:textColor="@color/font"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tvTotalItemsSold"
+        android:layout_width="wrap_content"
+        android:layout_height="55dp"
+        android:text="Total Items Sold: 0"
+        android:textSize="19sp"
+        android:layout_marginTop="10dp"
+        android:textColor="@color/font"
+        android:textStyle="bold"
+        android:fontFamily="@font/alkalami"
+        android:padding="10dp"
+        android:layout_gravity="center_horizontal"/>
+
+    <TextView
+        android:id="@+id/tvTotalProfit"
+        android:layout_width="wrap_content"
+        android:layout_height="55dp"
+        android:text="Total Profit: ₹0"
+        android:textSize="19sp"
+        android:fontFamily="@font/alkalami"
+        android:textStyle="bold"
+        android:padding="10dp"
+        android:textColor="@color/font"
+        android:layout_gravity="center_horizontal"/>
+
+    <!-- Table Header -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="10dp"
+        android:layout_marginTop="10dp"
+        android:background="#A9A8A8"> <!-- Used a valid light gray color -->
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="User Name"
+            android:textColor="@color/font"
+            android:textStyle="bold"
+            android:gravity="center"/>
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Email"
+            android:textStyle="bold"
+            android:textColor="@color/font"
+            android:gravity="center"/>
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Items"
+            android:textColor="@color/font"
+            android:textStyle="bold"
+            android:gravity="center"/>
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Total Price"
+            android:textStyle="bold"
+            android:textColor="@color/font"
+            android:gravity="center"/>
+    </LinearLayout>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerViewMIS"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:padding="10dp"
+        android:gravity="center"/>
+
+    <Button
+        android:id="@+id/btnExportPDF"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Export to PDF"
+        android:padding="10dp"
+        android:textColor="@color/white"
+        android:layout_marginTop="10dp"
+        android:layout_gravity="center_horizontal"/>
+
+
+
+</LinearLayout>
